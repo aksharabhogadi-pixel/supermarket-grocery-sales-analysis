@@ -26,8 +26,8 @@ The dataset contains supermarket sales records with information about products, 
 
 4. KPI definitions
 
-- Total Sales: Sum of all sales amounts-
-- Total Profit: Sum of all profit values.
+- Total Sales: Sum of all sales amounts-14956982
+- Total Profit: Sum of all profit values-3747121.2
 - Total Orders:9995
 
 5. Dashboard preview
